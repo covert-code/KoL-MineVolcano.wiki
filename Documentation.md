@@ -52,6 +52,11 @@ Appropriate indentation with a buffer size of four spaces should be applied. All
 
 In the Graphical CLI, run the command `minevolcano X` where `X` is the number of turns you want to spend.
 
+##### Example
+The following code spends 153 turns mining [the Gold mine](http://kol.coldfront.net/thekolwiki/index.php/The_Velvet_/_Gold_Mine_%28Mining%29)
+
+    > minevolcano 153
+
 &nbsp;
 
 ***
