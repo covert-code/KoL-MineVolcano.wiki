@@ -10,5 +10,5 @@ None.
 
     `svn checkout https://github.com/AllenTuring/KoL-MineVolcano/trunk`
 
-- Run the script with the command `minevolcano X` where X is the number of turns you want to spend.
+- Run the command `minevolcano X` where X is the number of turns you want to spend.
 - Kmail (#2410942) with issues, or interact here on GitHub.
