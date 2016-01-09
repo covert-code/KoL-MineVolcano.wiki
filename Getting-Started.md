@@ -18,12 +18,9 @@ To start with, you'll need a [Kingdom of Loathing account](http://www.kingdomofl
 2. Download the latest build of [KoLMafia](http://builds.kolmafia.us/).
 3. Download wrldwzrd89's [Daily Downloader](https://github.com/wrldwzrd89/kolmafia-daily-downloader).
 
-##### Mafia and ASH scripting resources
+##### Mafia resources
 * [See the tutorial.](http://wiki.kolmafia.us/index.php?title=KoLmafia_Guide)
 * [Bookmark the Mafia manual.](http://kolmafia.sourceforge.net/manual.html)
-* Check out the Mafia [wiki](http://wiki.kolmafia.us/index.php?title=Main_Page) and [forums](http://kolmafia.us/) for help.
-* [Basic Scripting Guide](http://kolmafia.sourceforge.net/scripting.html)
-* [Advanced Scripting Guide](http://kolmafia.sourceforge.net/advanced.html)
 
 &nbsp;
 
