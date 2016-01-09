@@ -50,7 +50,7 @@ Appropriate indentation with a buffer size of four spaces should be applied. All
 
 ## Usage
 
-Run the command `minevolcano X` where X is the number of turns you want to spend.
+In the Graphical CLI, run the command `minevolcano X` where `X` is the number of turns you want to spend.
 
 &nbsp;
 
