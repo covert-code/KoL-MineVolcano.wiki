@@ -5,7 +5,7 @@
     * [Usage](https://github.com/AllenTuring/KoL-MineVolcano/wiki/Documentation#usage)
     * [Internal Documentation](https://github.com/AllenTuring/KoL-MineVolcano/wiki/Documentation#internal-documentation)
     * [Structure](https://github.com/AllenTuring/KoL-MineVolcano/wiki/Documentation#structure)
-* [Usage](https://github.com/AllenTuring/KoL-MineVolcano/wiki/Documentation#utilities)
+* [Usage](https://github.com/AllenTuring/KoL-MineVolcano/wiki/Documentation#usage)
 
 &nbsp;
 
